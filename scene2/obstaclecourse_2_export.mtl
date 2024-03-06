@@ -1,0 +1,42 @@
+# Blender 3.6.4 MTL File: 'obstaclecourse_2_export.blend'
+# www.blender.org
+
+newmtl MovingObstMat
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd /home/kodama/TheConstruct/3d_models/deeplearning/kenney_prototypeTextures(1)/PNG/Orange/texture_08.png
+
+newmtl Obstacles_mate
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd /home/kodama/TheConstruct/3d_models/deeplearning/kenney_prototypeTextures(1)/PNG/Green/texture_08.png
+
+newmtl _1___Default
+Ns 11.455134
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd /home/kodama/TheConstruct/3d_models/deeplearning/kenney_prototypeTextures(1)/PNG/Dark/texture_04.png
+
+newmtl _2___Default
+Ns 22.129845
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.254902 0.776471
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
